@@ -14,5 +14,5 @@ export const site = {
   /** NEEDS CONFIRMATION: the inbox that answers privacy requests. */
   supportEmail: "support@ahmedbuildapps.com",
   /** Bump when the policy text changes. */
-  legalUpdated: "7 November 2026",
+  legalUpdated: "19 December 2026",
 } as const;
